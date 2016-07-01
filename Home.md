@@ -1,1 +1,1 @@
-Welcome to the wykop_wyzwanie_naukaprogramowania wiki!
+Witaj na wiki wykopowego tagu #wyzwaniepython :smiley:!
