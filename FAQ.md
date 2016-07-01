@@ -14,4 +14,4 @@ Obserwuj tag **[#wyzwaniepython](http://www.wykop.pl/tag/wyzwaniepython/)** lub 
 
 Głosujemy na zaproponowane przez uczestników projekty, piszemy i uczymy się przez dwa tygodnie, oceniami rozwiązania i powtarzamy.
 
-Zasady dyskutowaliśmy [tutaj](http://www.wykop.pl/wpis/18426821), a najświeższe ustalenia dopracowujemy na bieżąco i w miarę możliwości przenosimi na wiki tutaj.
+Zasady dyskutowaliśmy [tutaj](http://www.wykop.pl/wpis/18426821), a najświeższe ustalenia dopracowujemy na bieżąco i w miarę możliwości przenosimi na wiki [tutaj](https://github.com/qofnaught/wykop_wyzwanie_naukaprogramowania/wiki/Zasady).
