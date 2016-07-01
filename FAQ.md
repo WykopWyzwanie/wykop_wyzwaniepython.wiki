@@ -15,3 +15,7 @@ Obserwuj tag **[#wyzwaniepython](http://www.wykop.pl/tag/wyzwaniepython/)** lub 
 Głosujemy na zaproponowane przez uczestników projekty, piszemy i uczymy się przez dwa tygodnie, oceniami rozwiązania i powtarzamy.
 
 Zasady dyskutowaliśmy [tutaj](http://www.wykop.pl/wpis/18426821), a najświeższe ustalenia dopracowujemy na bieżąco i w miarę możliwości przenosimi na wiki [tutaj](https://github.com/qofnaught/wykop_wyzwanie_naukaprogramowania/wiki/Zasady).
+
+### 5. Jakiej wersji Pythona używamy?
+
+Po dyskusji doszliśmy do wniosku, że każdy może wybrać tę wersję, z którą czuje się lepiej: **3.5 lub 2.7**.
