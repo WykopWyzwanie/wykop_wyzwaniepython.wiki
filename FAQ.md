@@ -19,3 +19,9 @@ Zasady dyskutowaliśmy [tutaj](http://www.wykop.pl/wpis/18426821), a najświeżs
 ### 5. Jakiej wersji Pythona używamy?
 
 Po dyskusji doszliśmy do wniosku, że każdy może wybrać tę wersję, z którą czuje się lepiej: **3.5 lub 2.7**.
+
+### 6. Dlaczego tylko Python?
+
+Bo na początku łatwiej będzie to zorgranizować z jedną grupą skupioną wokół jednego języka. Bynajmniej nie jest tak, że się temu sprzeciwiamy - jeśli znajdzie się grupa, która będzie chciała zorganizować np. #wyzwaniejava, zachęcamy. Pojawiły się nawet głosy, by korzystać z tych samych zadań - proszę bardzo :smiley:.
+
+Były też sugestie, żeby pozwolić na korzystanie z różnych języków programowania w ramach jednego "wyzwania". Temu się przeciwiamy, gdyż w naszym odczuciu wprowadzi to tylko chaos. Wyszliśmy od #naukaprogramowania oraz #python i tego się trzymamy. Jeśli mamy dopuszczać inne języki programowania, to w osobnych tagach.
