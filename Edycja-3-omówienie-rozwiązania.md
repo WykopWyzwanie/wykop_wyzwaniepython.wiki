@@ -61,7 +61,7 @@ Wartości odpowiednich pól (a także informacja czy to pole ma być wyświetlan
 ```
 --
 Funkcja `parse(cmd, *args, **kwargs)` działa w bardzo prosty sposób.
-Próbuje ona wyciągnąć funkcję obsługującą daną komendę z namespace CmdHandlers, a jeśli się to nie uda to funkcją obsługująca jest pusta lambda, czyli w praktyce komenda zostaje pominięta.
+Próbuje ona wyciągnąć funkcję obsługującą daną komendę z namespace CmdHandlers, a jeśli się to nie uda to funkcją obsługującą jest pusta lambda, czyli w praktyce komenda zostaje pominięta.
 Po wyciągnięciu odpowiedniej funkcji obsługującej jest ona wywoływana z argumentami przekazanimi jako `*args` i `**kwargs`.
 ```python
 def parse(cmd, *args, **kwargs):
