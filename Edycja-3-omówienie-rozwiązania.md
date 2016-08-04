@@ -2,7 +2,7 @@
 
 [Link do rozwiązania](https://github.com/WykopWyzwanie/wykop_wyzwaniepython/blob/master/edycja3/rozwiazanie.py)
 --
-Do rozwiązania potrzebne będą 3 biblioteki - `os`, `shutil` oraz `glob`.
+Do rozwiązania potrzebne będą 4 biblioteki - `os`, `shutil`, 'datetime' oraz `glob`.
 ```python
 import os
 import shutil
