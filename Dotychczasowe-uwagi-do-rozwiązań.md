@@ -39,4 +39,24 @@ with open(path, 'w') as write_file
 
 ### 8. Zadbaj, by program działał zgodnie ze specyfikacją.
 
-### 9. Do pobierania rozszerzenia możesz użyć os.path.splitext(). 
+### 9. Do pobierania rozszerzenia możesz użyć os.path.splitext().
+
+### 10. Unikaj zmiennych globalnych.
+
+### 11. Nie używaj nazw zarezerwowanych przez wbudowane funkcje:
+
+* [lista dla Pythona 2](https://docs.python.org/2/library/functions.html)
+* [lista dla Pythona 3.5](https://docs.python.org/3.5/library/functions.html)
+
+### 12. Nie porównuj zmiennych zawierających wartości logiczne czy wyniku funkcji takie zwracającej z `True`
+
+Np. zamiast:
+```python
+if os.path.isdir(path) == True:
+    # kod
+```
+pisz
+```python
+if os.path.isdir(path):
+    # kod
+```
