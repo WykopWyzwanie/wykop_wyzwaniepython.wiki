@@ -1,4 +1,4 @@
-##Edycja 2
+##Zadanie 1.2
 
 Prezentowane rozwiązanie nie jest rozwiązaniem najkrótszym czy najsprytniejszym, ponieważ głównym celem jest pokazanie osobom początkującym w jaki sposób można podzielić duże zadanie na mniejsze części, wydzielone do małych, wyspecjalizowanych funkcji.
 
