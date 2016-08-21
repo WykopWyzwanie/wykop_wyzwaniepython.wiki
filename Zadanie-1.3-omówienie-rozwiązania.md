@@ -1,4 +1,4 @@
-##Edycja 3
+##Zadanie 1.3
 
 [Link do rozwiązania](https://github.com/WykopWyzwanie/wykop_wyzwaniepython/blob/master/edycja3/rozwiazanie.py)
 --
